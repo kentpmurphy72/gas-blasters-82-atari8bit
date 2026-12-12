@@ -1,9 +1,9 @@
 # Gas Blasters '82 — Project To-Do List
 
-**Version:** 0.54  
-**Date:** 2026-11-26  
+**Version:** 0.55  
+**Date:** 2026-12-11  
 **Target:** Atari 800XL  
-**Status:** Stage 1 v0.5 implemented and accepted as a playable prototype; remaining full game in design/development  
+**Status:** Stage 1 v0.5 and standalone Stage 2 v0.4 accepted and tagged; remaining full game in design/development  
 **Companion documents:** [Game Design](GAME_DESIGN.md) · [Art Assets](ART_ASSETS.md)
 
 > Living checklist. An unchecked item is not necessarily an approved requirement; some items are proposed work that depends on design decisions. Update this file as tasks are finished or scope changes.
@@ -13,7 +13,7 @@
 
 - **User:** Played the standalone v0.4 XEX in Atari800; reported **“Works as expected”** and approved v0.4. This is gameplay acceptance, not a claim of separate PAL/hardware or itemized manual test coverage.
 - **Codex evidence:** 35 new-version CPU tests, 114 prior regressions, five validators PASS; 207 historical asset/tool blobs preserved. See [validation](../assets/stage2_v04/validation.md) and [Stage 2 §29](STAGE2_DESIGN.md).
-- **Checklist:** Four v0.4 implementation, effects, tests and acceptance tasks completed. **89 complete / 89 open / 178 total**. Full Stage 2 remains open; winding/forks/enemies/car blasts are not implemented. Git release refs must be verified separately.
+- **Checklist:** Four v0.4 implementation, effects, tests and acceptance tasks completed. **89 complete / 89 open / 178 total**. Full Stage 2 remains open; winding/forks/enemies/car blasts are not implemented. Git refs verified: `stage2-v0.4` and the accepted `main` snapshot resolve to `4760ef4`; the v0.4 remote feature branch was retired.
 
 ## Stage 2 v0.4 off-road implementation evidence
 
@@ -22,14 +22,14 @@
   600-unit crash, staged PMG skid/smoke/shake and brief POKEY warnings, orange/red
   off-road vs green GAS failure, shared lives/retry and GAS→grass→arrival priority.
 - New standalone [v0.4 XEX/source/build/tests/profile](../assets/stage2_v04/README.md)
-  on the existing feature branch; all accepted prior artifacts are preserved.
+  originally committed on the v0.4 feature branch and integrated into `main`; all accepted prior artifacts are preserved.
 - **Acceptance (2026-11-26):** User played the v0.4 standalone XEX in Atari800, reported **“Works as expected”**, and approved the milestone. Codex's environment did not run Atari800; independent PAL-mode and physical hardware testing are not established. Winding/forks/traffic/blasts/pickups, Stage 3 and integration remain future work.
 
-## Stage 2 v0.4 off-road design approved — 2026-11-14
+## Stage 2 v0.4 off-road design approved — 2026-11-14 (historical checkpoint)
 
 - **Approval / scope:** The user approved v0.4's new car-center classification and **12/10/8 Q4** pavement/shoulder/grass steering; **600 units / 2.0 accumulated grass seconds** (+5 NTSC / +6 PAL per frame); grass run / shoulder pause / pavement reset; progressive skid/shake/smoke/audio; distinct **orange/red off-road crash**, one-life penalty and existing FIRE retry loop; strongest-of-surface-and-pressure handling; and **GAS→grass→arrival** same-tick priority. See [Stage 2 §28](STAGE2_DESIGN.md).
-- **Git baseline verified:** Immutable `stage2-v0.3` and `main` both reference `c0c68285c1fc947c89520a5123e462bd98509e1e`. Old `feature/stage2-road-zones-v0.3` branch is deleted. New design/implementation branch: `feature/stage2-offroad-consequences-v0.4`.
-- **Status:** Design/implementation assignment only. **No v0.4 6502 XEX, CPU tests, Atari800 playtest or hardware validation yet.** The four v0.4 implementation/test checklist items below remain unchecked; no accepted Stage 1/Stage 2 XEX changed.
+- **At design kickoff:** Immutable `stage2-v0.3` and the then-current `main` both referenced `c0c68285c1fc947c89520a5123e462bd98509e1e`. Old `feature/stage2-road-zones-v0.3` branch is deleted. New design/implementation branch: `feature/stage2-offroad-consequences-v0.4`.
+- **Historical design-only status:** No v0.4 XEX or test/playtest evidence existed at this point, and the four tasks below were then unchecked. These tasks were subsequently completed; see the current acceptance summary above.
 - **Current checklist counts:** **85 completed / 93 open / 178 total** (historical design-approval snapshot). Historical counts in dated progress notes below are retained as historical snapshots.
 
 ## Stage 2 v0.3 geometry prototype accepted — 2026-11-11
