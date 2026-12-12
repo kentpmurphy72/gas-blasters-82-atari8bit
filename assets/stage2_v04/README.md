@@ -2,8 +2,11 @@
 
 Standalone native 6502 XEX for stock Atari 800XL / 64 KB, based on accepted v0.3.
 Authoritative gameplay specification: `docs/STAGE2_DESIGN.md` §28. All historical
-XEX/source/manifest/test files are preserved. **Implemented and CPU verified;
-Codex did not run Atari800/hardware; user subsequently playtested v0.4 in Atari800 on 2026-11-26 and accepted its behavior. No independently documented PAL-mode or physical 800XL testing.**
+XEX/source/manifest/test files are preserved. **Implemented and CPU verified.**
+The user subsequently playtested and accepted v0.4 in Atari800 on 2026-11-26.
+See [acceptance.json](acceptance.json) for the **post-build acceptance record**;
+[validation.json](validation.json) preserves Codex's earlier build-time test results
+and pre-playtest status. No separate PAL-mode or physical 800XL testing is claimed.
 
 ## Build, test and launch
 
@@ -159,4 +162,8 @@ Actual raster/sound quality, hardware timing and handling feel need Atari800.
    exterior, two separate fresh FIRE presses and clean new run. Report NTSC/PAL
    mode, audio/readability and performance before acceptance.
 
-No merge, tag or branch deletion; awaiting explicit user gameplay acceptance.
+**Release closed:** The accepted `stage2-v0.4` tag is immutable at commit
+`4760ef4a65e9f9f2c68220023061febfb84bcd46`; the accepted feature branch
+was merged into `main` and retired. The original emulator checklist and
+build-time `NOT RUN` evidence above remain historical; the user's later Atari800
+approval is recorded separately in [acceptance.json](acceptance.json).

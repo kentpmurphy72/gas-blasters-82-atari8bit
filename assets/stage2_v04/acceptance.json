@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "record_type": "user_milestone_acceptance",
+  "milestone": "stage2-v0.4",
+  "milestone_name": "Stage 2 v0.4 — Off-Road Consequences",
+  "release": {
+    "tag": "stage2-v0.4",
+    "accepted_commit": "4760ef4a65e9f9f2c68220023061febfb84bcd46",
+    "xex_path": "assets/stage2_v04/GasBlasters82_Stage2_Offroad_v04.xex",
+    "xex_sha256": "241554e62bf7be97c5ae505b599e9ababff2f34462c5ba6d13e74d9d2628a9c1",
+    "xex_bytes": 26710,
+    "feature_branch_retired": true
+  },
+  "acceptance": {
+    "accepted": true,
+    "date": "2026-11-26",
+    "basis": "User reported playtesting the standalone v0.4 XEX in Atari800 and explicitly approved the milestone in the project conversation.",
+    "user_feedback": "Works as expected.",
+    "environment": "Atari800 emulator (user-reported)",
+    "ntsc_or_pal_mode": "not specified",
+    "separate_pal_mode_test": "not documented",
+    "physical_atari_800xl_test": "not documented",
+    "exhaustive_manual_regression": "not documented",
+    "scope": "Standalone Stage 2 v0.4 playable behavior; not integrated full-game acceptance"
+  },
+  "implementation_evidence": {
+    "validation_path": "assets/stage2_v04/validation.json",
+    "validation_markdown_path": "assets/stage2_v04/validation.md",
+    "build_time_v04_cpu_tests_passed": 35,
+    "build_time_historical_regressions_passed": 114,
+    "build_time_validators_passed": 5,
+    "build_time_atari800": "NOT RUN",
+    "build_time_hardware": "NOT RUN",
+    "original_validation_accepted_field": false,
+    "note": "The original validation.json was generated before user playtesting. Its accepted=false is historically correct and is not overwritten by this later acceptance record."
+  },
+  "design_reference": "docs/STAGE2_DESIGN.md Sections 28-29",
+  "recorded_at": "2026-12-12",
+  "provenance": "Project conversation user acceptance and subsequently verified Git refs. No new gameplay test was performed to create this record."
+}

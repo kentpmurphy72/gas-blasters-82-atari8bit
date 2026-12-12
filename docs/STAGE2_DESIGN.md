@@ -786,7 +786,7 @@ branch deletion is implied by implementation.
 
 ## 29. Stage 2 v0.4 user acceptance and release closeout — 2026-11-26
 
-**User acceptance:** The user playtested the standalone `assets/stage2_v04/GasBlasters82_Stage2_Offroad_v04.xex` in Atari800, reported **“Works as expected”**, and explicitly **approved Stage 2 v0.4**. This confirms the playable off-road-consequences milestone; it is not a claim of separately verified PAL-mode, exhaustive manual test cases, or physical Atari 800XL hardware coverage.
+**User acceptance:** The user playtested the standalone `assets/stage2_v04/GasBlasters82_Stage2_Offroad_v04.xex` in Atari800, reported **“Works as expected”**, and explicitly **approved Stage 2 v0.4**. The [machine-readable acceptance record](../assets/stage2_v04/acceptance.json) is separate from the original pre-playtest [validation snapshot](../assets/stage2_v04/validation.json). This confirms the playable off-road-consequences milestone; it is not a claim of separately verified PAL-mode, exhaustive manual test cases, or physical Atari 800XL hardware coverage.
 
 **Implementation and independent evidence:** Codex's committed [v0.4 validation report](../assets/stage2_v04/validation.md) records **35 v0.4 native CPU tests, 114 earlier regressions, and five validators passing**. Its environment did **not** run Atari800 or real hardware. Versioned XEX SHA-256: `241554e62bf7be97c5ae505b599e9ababff2f34462c5ba6d13e74d9d2628a9c1`; verified preservation inventory covers **207 historical assets/tools**. The user's Atari800 acceptance is separate evidence from these automated results.
 

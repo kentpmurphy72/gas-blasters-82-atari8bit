@@ -16,6 +16,7 @@
 - **Minimal prompts in conversation:** A milestone prompt identifies the assignment, **existing** branch, authoritative documents, execution boundary and expected completion report. Reference the design rather than reproducing it. Do not routinely commit separate `CODEX_*_PROMPT.md` files.
 - **Handle gaps explicitly:** If a functional requirement is missing or conflicts between documents, clarify it and update the authoritative design with user approval before implementation. Codex may make normal technical implementation choices within approved requirements, but must not invent gameplay or acceptance criteria.
 - **Validation and closeout:** Codex reports actual build/test/emulator evidence and updates implementation documentation. The user reviews playable behavior and authorizes release tagging, merging and branch cleanup. Historical conversation prompts need **no retroactive reconstruction**.
+- **Separate build evidence from later acceptance:** Keep generated `manifest.json` and `validation.json` as snapshots of what Codex actually built/tested at that time. After user playtesting, add a distinct versioned `assets/<milestone>/acceptance.json` recording the user's decision, date, environment, any unverified modes, accepted tag/commit and XEX checksum. Never rewrite original test fields such as `accepted: false` merely because the milestone was accepted later. See the [v0.4 example](../assets/stage2_v04/acceptance.json).
 
 ## Branch and merge convention
 
