@@ -87,7 +87,7 @@ Stage 3 or Stage 1 integration are implemented.
 
 ## Concrete provisional art/audio tuning
 
-These are implementation choices within §28, pending actual Atari800 evaluation:
+These are provisional implementation choices within §28. The user subsequently accepted v0.4 in Atari800; any further tuning should occur in a future milestone:
 
 - Combined car shake amplitude is the **maximum**, not sum, of GAS and off-road
   requests, never more than ±2 native color pixels. Pressure-only shake keeps
