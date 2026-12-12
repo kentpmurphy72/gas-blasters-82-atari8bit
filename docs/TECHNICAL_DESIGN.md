@@ -292,4 +292,4 @@ CPU/alias-model tests cover traction and exact boundary clocks, smoke/audio,
 priority ties, lives/retry, memory writes and existing gameplay. The measured
 cycle report excludes ANTIC DMA/OS interrupts; existing multi-frame redraw and
 nominal clock limitations remain. Actual Atari800/hardware visual/audio/feel
-coverage is NOT RUN in the build environment; user acceptance is pending.
+coverage was NOT RUN in Codex's build environment. The user separately playtested and accepted the v0.4 XEX in Atari800 on 2026-11-26; independent PAL-mode and physical hardware testing remain unverified. The `stage2-v0.4` tag preserves accepted commit `4760ef4a65e9f9f2c68220023061febfb84bcd46`.
