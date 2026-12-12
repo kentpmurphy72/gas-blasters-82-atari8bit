@@ -68,3 +68,10 @@ The tags and full history survive the deletion of the five old feature branches.
 **Designed** = documented, not executable. **Implemented** = native XEX built. **CPU tested** = offline 6502 harness passed. **User playtested** = tested gameplay feel in Atari800 by user. **Regression verified** = relevant end-to-end manual test checklist passed with evidence. **Hardware verified** = physical 800XL run. **Prototype accepted** does not imply production-ready.
 
 See [project README](../README.md) and [Codex rules](../AGENTS.md).
+
+## Stage 2 v0.4 closeout — verified
+
+- `stage2-v0.4` is an immutable lightweight tag at `4760ef4a65e9f9f2c68220023061febfb84bcd46`; `main` reached the same accepted commit through fast-forward integration.
+- The completed `feature/stage2-offroad-consequences-v0.4` remote branch was deleted. Only `main` remained on the remote at verification, and all earlier Stage 1/2 tags remained intact.
+- The Codex report recorded 35 v0.4 CPU tests, 114 historical regressions and five validators passing. The user separately accepted v0.4 after Atari800 playtesting on 2026-11-26. No separate PAL-mode or physical hardware coverage is claimed.
+- Documentation-only updates on `main` after tagging must not rewrite `stage2-v0.4`.
