@@ -4,7 +4,7 @@ A work-in-progress comedy action game for the **Atari 800XL (64 KB)**, written i
 
 ## Current playable baseline: Stage 1 v0.5
 
-**Stage 1: Escape Taco Smell** is the accepted *playable prototype* on `main`, preserved at tag [`stage1-v0.5`](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage1-v0.5). The user has playtested it and considers **eight-way walking and indoor gas blasting good enough for now**, with balancing and polish deferred. This is **not** a production release or a claim of exhaustive emulator/hardware validation.
+**Stage 1: Escape Taco Smell** is the accepted *playable prototype* on `main`, preserved at tag [`stage1-v0.5`](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage1-v0.5). The user has playtested it and considers **eight-way walking and indoor gas blasting good enough for now**, with balancing and polish deferred. This is **not** a production release or a claim of exhaustive emulator/hardware validation.
 
 - Three fixed, full-width restaurant rooms: Dining, Kitchen, Storage/Rear Exit; backtracking and three persistent hazmat pursuers.
 - Smooth eight-way Billy movement, collision/wall slide, and **eight-direction on-foot gas blasts** with a growing cloud, enemy knockback/stun, renewable gas shots and a short sound effect.
@@ -28,11 +28,7 @@ atari800 -xl -ntsc -nobasic -run assets/stage2_v04/GasBlasters82_Stage2_Offroad_
 # Repeat with -pal. Offline tests need tools/requirements-stage1-test.txt.
 ```
 
-**CPU verified; Atari800/hardware NOT RUN here; user acceptance pending.**
-See [build/memory/tuning and playtest notes](assets/stage2_v04/README.md) and
-[actual validation evidence](assets/stage2_v04/validation.md). No winding roads,
-forks, enemies, blasts, pickups, new HUD gauge or stage integration. Work stays
-on `feature/stage2-offroad-consequences-v0.4`; no merge/tag before acceptance.
+**Release closed:** The immutable [`stage2-v0.4`](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage2-v0.4) tag and the accepted `main` snapshot point to `4760ef4`; the feature branch was retired. Codex did not run Atari800; the user independently playtested and approved v0.4. Separate PAL-mode and physical hardware testing are not claimed. See [build notes](assets/stage2_v04/README.md) and [validation](assets/stage2_v04/validation.md). Winding roads, forks, enemies, car blasts and game integration remain future work.
 
 ## Stage 2 v0.2 — playable pressure/destination prototype
 
@@ -79,26 +75,12 @@ atari800 -xl -ntsc -nobasic -run assets/stage2_v03/GasBlasters82_Stage2_Road_Geo
 **CPU/geometry verified; user Atari800 playtested and accepted on 2026-11-11.** Codex's own environment did **not** run Atari800; user playtest mode (NTSC/PAL) and real Atari 800XL hardware testing are not separately verified. Off-road consequences remain deferred.
 See [build/memory/playtest notes](assets/stage2_v03/README.md) and
 [actual test results](assets/stage2_v03/validation.md). The accepted v0.2-r1 XEX,
-its source and all historical artifacts remain unchanged. **v0.3 release closed:** Immutable [`stage2-v0.3`](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage2-v0.3) and `main` resolve to `c0c68285c1fc947c89520a5123e462bd98509e1e`; the completed `feature/stage2-road-zones-v0.3` branch was removed.
-
-## Stage 2 v0.4 — approved off-road design, implementation pending
-
-[Stage 2 §28](docs/STAGE2_DESIGN.md) defines the user-approved next increment:
-**pavement/shoulder/grass steering 100%/≈83%/≈67%; a two-second accumulated
-grass timer that pauses on shoulders and resets on pavement; skid/shake/smoke
-and escalating sound; a distinct orange/red one-life off-road crash; and
-GAS→grass→pharmacy same-tick priority.** Existing GAS-pressure, lives, pharmacy
-and FIRE-retry rules remain intact. The work branch is
-[`feature/stage2-offroad-consequences-v0.4`](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/feature/stage2-offroad-consequences-v0.4)
-and **Section 28** is its authoritative design; the implementation prompt is delivered in the conversation.
-**No v0.4 executable or test results exist yet.** Do not tag or merge until a
-new XEX is built, validated and accepted by the user in Atari800.
+its source and all historical artifacts remain unchanged. **v0.3 release closed:** Immutable [`stage2-v0.3`](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage2-v0.3) preserves `c0c68285c1fc947c89520a5123e462bd98509e1e` (the historical `main` tip at v0.3 closeout); the completed `feature/stage2-road-zones-v0.3` branch was removed.
 
 ## Stage 2 v0.1 — driving mechanics accepted (r3, merged into main)
 
 The original v0.1 was user-playtested: basic driving was fine, but the car needed
-to move vertically with speed. **v0.1-r2 now implements that refinement** on
-`feature/stage2-driving-v0.1`, with CPU tests passing; the user has now playtested r2 in Atari800.
+to move vertically with speed. **The historical v0.1-r2 revision implemented that refinement**, with CPU tests passing and a subsequent user Atari800 playtest.
 UP increases road speed and moves the car toward a higher position; DOWN brakes
 to a positive minimum and moves it lower. Neutral preserves speed/target Y after
 brief smoothing. The user playtested r2 in Atari800 and requested a higher maximum-speed
@@ -188,20 +170,22 @@ On Windows, use the corresponding `.venv\Scripts\python.exe` and `.venv\Scripts\
 
 | Tag | Milestone |
 | --- | --- |
-| [stage1-v0.1](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage1-v0.1) | First playable Taco Smell prototype |
-| [stage1-v0.2](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage1-v0.2) | Three fixed rooms / room transitions |
-| [stage1-v0.3](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage1-v0.3) | Three-worker pursuit and initial blast |
-| [stage1-v0.4](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage1-v0.4) | Approved responsive eight-way movement |
-| [stage1-v0.5](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage1-v0.5) | Accepted Stage 1 gameplay prototype with eight-way gas blasting |
-| [stage2-v0.1](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage2-v0.1) | Accepted, user-playtested Stage 2 v0.1-r3 standalone driving prototype (`e0e4422`) |
-| [stage2-v0.2](https://github.com/kentpmurphy72/8bit-atari-mac65-gas-blasters-82/tree/stage2-v0.2) | Accepted Stage 2 v0.2-r1 pressure/pharmacy prototype (`8e46ef9`), verified tag |
+| [stage1-v0.1](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage1-v0.1) | First playable Taco Smell prototype |
+| [stage1-v0.2](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage1-v0.2) | Three fixed rooms / room transitions |
+| [stage1-v0.3](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage1-v0.3) | Three-worker pursuit and initial blast |
+| [stage1-v0.4](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage1-v0.4) | Approved responsive eight-way movement |
+| [stage1-v0.5](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage1-v0.5) | Accepted Stage 1 gameplay prototype with eight-way gas blasting |
+| [stage2-v0.1](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage2-v0.1) | Accepted, user-playtested Stage 2 v0.1-r3 standalone driving prototype (`e0e4422`) |
+| [stage2-v0.2](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage2-v0.2) | Accepted Stage 2 v0.2-r1 pressure/pharmacy prototype (`8e46ef9`), verified tag |
+| [stage2-v0.3](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage2-v0.3) | Accepted road geometry (`c0c6828`) |
+| [stage2-v0.4](https://github.com/kentpmurphy72/gas-blasters-82-atari8bit/tree/stage2-v0.4) | Accepted off-road consequences (`4760ef4`) |
 
 
-**Stage 2 v0.3 geometry-only is also user-accepted.** The proposed `stage2-v0.3` tag is approved for the final acceptance-documentation commit, but must be created and verified before listing it as an existing tag. The accepted build is `assets/stage2_v03/GasBlasters82_Stage2_Road_Geometry_v03.xex`.
+**Stage 2 v0.3 and v0.4 are user-accepted and tagged.** Versioned executables and evidence remain in `assets/stage2_v03/` and `assets/stage2_v04/`.
 
 Versioned XEXs, builders, tests and manifests are retained in the repository. The feature branches for these five milestones were removed **after tags were verified**. Future stages use new feature branches, reviewed integration into `main`, and new tags. See [workflow](docs/REPOSITORY_WORKFLOW.md).
 
-**Project status:** Stage 1 v0.5 accepted for continued game development; later stages and complete-game systems are still in development.
+**Project status:** Stage 1 v0.5 and standalone Stage 2 v0.4 are accepted. Full-game integration and later stages remain in development.
 
 ### Stage 2 v0.2 final gameplay controls (approved 2026-11-08)
 
