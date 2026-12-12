@@ -1,10 +1,10 @@
 # Gas Blasters '82 — Stage 2: Drive to the Pharmacy
 
 **Document:** Stage 2 Gameplay and Technical Design  
-**Milestone:** v0.1-r3 driving, v0.2-r1 pressure/destination, and v0.3 geometry-only accepted after Atari800 playtesting; v0.4 off-road consequences design approved, not implemented
-**Date:** 2026-11-14
+**Milestone:** Stage 2 v0.1-r3 driving, v0.2-r1 pressure/destination, v0.3 geometry and v0.4 off-road consequences user-accepted in Atari800; next milestone not yet approved
+**Date:** 2026-12-11
 **Target:** Atari 800XL, stock 64 KB, native 6502 Atari XEX  
-**Milestone status:** v0.3 geometry-only user-accepted and closed out: `stage2-v0.3` and `main` both point to `c0c68285c1fc947c89520a5123e462bd98509e1e`; the obsolete feature branch was removed. Accepted v0.2-r1 remains at immutable tag `stage2-v0.2`. User-approved v0.4 design is on `feature/stage2-offroad-consequences-v0.4` (native implementation pending).
+**Milestone status:** Accepted `stage2-v0.4` tag points to `4760ef4a65e9f9f2c68220023061febfb84bcd46`; its feature branch was merged into `main` and retired. Earlier immutable milestone tags remain available. See §29 for acceptance evidence.
 **Status:** **v0.1 driving mechanics accepted after user Atari800 playtest of r3 (2026-11-04).** Future extra upward car travel and polish are deferred. **The corrected standalone v0.2-r1 gas pressure and pharmacy destination prototype was user-playtested in Atari800 and accepted on 2026-11-08.** Initial two-minute drive, 20–100 MPH speed range, 2-mile destination and 2:45 gas-failure deadline are provisional balancing targets (Section 16). **Approved pressure-warning, shake, three-lives, explosion, and FIRE-retry behavior is recorded in Section 17. The pharmacy-arrival cutscene and FIRE-to-complete flow are confirmed in Section 18; the exact native-speed-to-MPH mapping is approved in Section 19, the fixed HUD presentation is approved in Section 20, terminal tie/replay controls are approved in Section 21, and the **Codex implementation/validation/delivery contract is defined in Section 22**.**
 **Repository destination:** `docs/STAGE2_DESIGN.md`  
 
@@ -792,4 +792,4 @@ branch deletion is implied by implementation.
 
 **Accepted scope:** Fixed 14/7/66/7/14 road bands; unshaken-center terrain classification; independent grass exposure with shoulder pause/pavement reset; 12/10/8 non-compounding steering; skid/shake/smoke and POKEY warnings; distinct orange/red off-road crash; existing green GAS failure, lives, FIRE retry and pharmacy success; GAS→grass→arrival same-tick priority. **Not accepted or implemented:** winding/narrow roads, forks, traffic/police/hazmat, four-way car blasts, Gas-Nix pickups, Stage 3, or full-game integration.
 
-**Release action authorization:** On 2026-11-26 the user instructed completion of the v0.4 documentation and closeout. Record actual merge, tag and branch retirement only after checking live Git references. Do not rewrite earlier release tags. The next proposed milestone (not yet approved) is v0.5 winding/narrowing roads, with the historical 40%-minimum and ~4-second narrowing proposal to be reviewed against today's 61%-normal pavement.
+**Release closeout verified:** Following authorization, `stage2-v0.4` and the accepted `main` snapshot both resolved to `4760ef4a65e9f9f2c68220023061febfb84bcd46`; the v0.4 remote feature branch was deleted. Preserve the immutable tag unchanged. Proposed v0.5 winding/narrowing roads remain subject to design approval and review of the old 40%-minimum road-width proposal.
